@@ -44,7 +44,7 @@ source_suffix = [".rst", ".md"]
 master_doc = "index"
 
 # General information about the project.
-project = "ScyllaDB video streaming sample app"
+project = "ScyllaDB Video Streaming Example"
 copyright = str(date.today().year) + ", ScyllaDB. All rights reserved."
 author = u"ScyllaDB Project Contributors"
 
@@ -102,6 +102,9 @@ html_theme_path = ["../.."]
 # A list of paths that contain custom static files. 
 # They are copied to the output’s _static directory.
 html_static_path = ["_static"]
+
+# These paths are relative to html_static_path
+html_css_files = ["css/custom.css"]
 
 # Theme options are theme-specific and customize the look and feel of a theme
 # further.  For a list of options available for the theme, see the
